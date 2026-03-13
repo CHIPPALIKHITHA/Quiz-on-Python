@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Python Quiz</title>
+
+<link rel="stylesheet" href="/styles/main.css">
+
+</head>
+
+<body id="app">
+
+<div class="background-container">
+<img src="/images/python_image.png" class="center-image">
+</div>
+
+<div class="quiz-container">
+
+<!-- Header -->
+
+<div class="top-bar">
+
+<div class="score">
+Score: <%= locals.totalScore ? totalScore : 0 %>
+</div>
+
+<div class="timer">
+⏳ <span id="timer">15</span>s
+</div>
+
+</div>
+
+
+<!-- Progress -->
+
+<div class="progress-container">
+
+<div class="progress-bar" id="progressBar"></div>
+
+</div>
+
+<p class="question-number">
+Question <%= locals.questionNumber ? questionNumber : 1 %>
+</p>
+
+
+<!-- Question -->
+
+<div class="question-card">
+
+<h2>
+<%= question.question %>
+</h2>
+
+<form action="/submit" method="post">
+
+<input
+type="text"
+name="answer"
+placeholder="Type your answer..."
+autocomplete="off"
+required
+/>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<script>
+
+let time = 15;
+
+let timer = document.getElementById("timer");
+
+let countdown = setInterval(() => {
+
+time--;
+
+timer.innerText = time;
+
+if(time <= 0){
+
+clearInterval(countdown);
+
+alert("⏰ Time up!");
+
+window.location.href = "/";
+
+}
+
+},1000);
+
+
+/* progress bar */
+
+let progress = document.getElementById("progressBar");
+
+let current = <%= locals.questionNumber ? questionNumber : 1 %>;
+
+let total = 20;
+
+progress.style.width = (current/total)*100 + "%";
+
+
+/* game over */
+
+var wasCorrect = "<%= locals.wasCorrect %>";
+
+if(wasCorrect === "false"){
+
+alert("Game Over! Score: <%= locals.totalScore %>");
+
+document.getElementById("app").innerHTML = `
+
+<div class="gameover">
+
+<h1>Game Over</h1>
+
+<p>Your Score: <%= locals.totalScore %></p>
+
+<a href="/">Restart Quiz</a>
+
+</div>
+
+`;
+
+launchConfetti();
+
+}
+
+
+/* confetti */
+
+function launchConfetti(){
+
+for(let i=0;i<100;i++){
+
+let confetti = document.createElement("div");
+
+confetti.className="confetti";
+
+confetti.style.left=Math.random()*100+"vw";
+
+confetti.style.animationDuration=(Math.random()*3+2)+"s";
+
+document.body.appendChild(confetti);
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

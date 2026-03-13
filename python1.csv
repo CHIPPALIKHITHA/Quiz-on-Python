@@ -1,0 +1,121 @@
+question,answer
+In which year was Python created?,1991
+Python is a __________ typed language.,Dynamically
+Which typing does Python use?,Dynamic
+Which function is used to display output?,print()
+Which function is used to take user input?,input()
+Input taken using input() is of which type by default?,String
+What symbol is used for comments in Python?,#
+"""Hello"" is an example of which data type?",String
+Which keyword is used to check data type?,type
+Python variables are __________ typed.,Dynamically
+Can a variable change its data type in Python?,Yes
+What is the symbol used for assignment?,=
+Which operator gives floor division?,//
+Which operator is used for exponentiation?,**
+What does == check?,Equality
+What does != represent?,Inequality
+What is the output type of comparison operators?,Boolean
+Name the logical operator for AND.,and
+Name the logical operator for OR.,or
+Name the logical operator for NOT.,not
+Which operator checks identity?,is
+Which operator checks membership?,in
+Which operator performs bitwise AND?,&
+Which operator performs bitwise OR?,`
+Which operator performs bitwise XOR?,^
+Which operator shifts bits to the left?,<<
+Which operator shifts bits to the right?,>>
+Which keyword is used to define a function?,def
+Which keyword is used for looping?,for
+Which keyword is used for condition checking?,if
+Which keyword represents Boolean true?,TRUE
+Which keyword represents Boolean false?,FALSE
+Which keyword represents no value?,None
+Are Python keywords case-sensitive?,Yes
+Can keywords be used as variable names?,No
+What error occurs when a keyword is used as a variable?,SyntaxError
+What operator is used in a ternary expression?,if
+What module is used to list Python keywords?,keyword
+What do data types classify in Python?,Data
+Everything in Python is an __________.,Object
+Python data types are implemented as __________.,Classes
+Variables in Python are __________ of classes.,Instances
+Which data type stores whole numbers?,int
+Which numeric data type stores decimal values?,float
+Which data type represents imaginary numbers?,complex
+What symbol denotes the imaginary part of a complex number?,j
+Which data type represents ordered collections?,Sequence
+What is the data type of text in Python?,str
+Which sequence data type is mutable?,list
+Which sequence data type is immutable?,tuple
+Which brackets are used to create lists?,[]
+Which brackets are used to create tuples?,()
+Which data type stores key-value pairs?,dict
+Which data type stores unique values only?,set
+What happens to duplicates in a set?,Removed
+Are sets ordered or unordered?,Unordered
+Which keyword checks membership in a set?,in
+Which data type represents True or False?,bool
+What is the Boolean value for truth?,TRUE
+What is the Boolean value for falsity?,FALSE
+What are values behaving like True called?,Truthy
+What are values behaving like False called?,Falsy
+Which data type cannot be indexed?,set
+Which function creates an empty set?,set
+Which data type maps keys to values?,dict
+Can dictionary keys be duplicated?,No
+Are dictionary keys case-sensitive?,Yes
+Which method safely accesses dictionary values?,get
+What operator accesses elements by position?,Indexing
+Which index accesses the last element?,-1
+Which keyword checks the data type of a value?,type
+What type does True belong to?,bool
+Which collection allows mixed data types?,list
+Which collection preserves insertion order?,list
+Which collection uses colon separators?,dict
+Which data type uses curly braces?,set
+Which data type supports tuple packing?,tuple
+What controls program flow based on conditions?,Conditional
+Which statement executes code when condition is true?,if
+Which statement runs when condition is false?,else
+What does elif stand for?,Elseif
+Which structure checks conditions within conditions?,Nested
+What repeats actions efficiently?,Loops
+Which loop iterates over sequences?,for
+Which loop runs based on condition?,while
+Which function generates a sequence of numbers?,range
+Which loop is best for counting items?,for
+Which loop may run infinitely?,while
+Which loop never ends when condition is always true?,Infinite
+What keyword exits a loop immediately?,break
+What keyword skips current iteration?,continue
+What keyword represents empty statements?,pass
+What loop is inside another loop called?,Nested
+Which keyword checks conditions repeatedly?,while
+Which keyword iterates through collections?,for
+What keyword stops loop execution?,break
+Which statement returns control to loop start?,continue
+What keyword does nothing but avoids error?,pass
+What block groups reusable code?,Function
+Which keyword defines a function?,def
+What keyword sends value back from function?,return
+What are values passed to functions called?,Arguments
+What are function input variables called?,Parameters
+Which argument has default value?,Default
+Which argument uses parameter names?,Keyword
+Which argument depends on position?,Positional
+Which symbol represents non-keyword arguments?,*args
+Which symbol represents keyword arguments?,**kwargs
+What function exists inside another function?,Inner
+What unnamed function uses lambda?,Anonymous
+Which keyword creates anonymous functions?,lambda
+What ends a function execution?,return
+What type of function calls itself?,Recursive
+What prevents infinite recursion?,Basecase
+What passing affects original object?,Mutable
+What passing does not affect original object?,Immutable
+What is Python’s argument passing mechanism?,Reference
+What data structure is mutable in functions?,List
+What data type remains unchanged in functions?,Integer
+What is returned if no return value exists?,None
