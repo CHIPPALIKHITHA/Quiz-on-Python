@@ -14,7 +14,7 @@ const db = new pg.Client({
   user: "postgres",
   host: "localhost",
   database: "python_quiz",
-  password: "L1kh1th@2005",
+  password: "abc123",
   port: 5432,
 });
 
@@ -77,3 +77,4 @@ function nextQuestion() {
 app.listen(port, () => {
   console.log(`Server running on http://localhost:${port}`);
 });
+
